@@ -118,3 +118,23 @@ git push -u orign main
 git push -u origin main 
 git push -origin madter
 git push -u origin master
+git 
++clear
+clear
+git --verion
+git --version
+git config --global user .name "nishant8832"
+git config --global user.name "nishant8832"
+git config --global user.email"pandeynishant8832@gmail.com"
+mkdir HTML-CSE-22 $$ cd HTML-CSE-22
+git status
+git init
+echo "hello">HTML-CSE-22
+git status
+git add HTML-CSE-22
+git commit -m "HTML-CSE-22"
+git remote add originhttps://github.com/nishant8832/HTML-CSE-22.git
+git remote add orign https://github.com/nishant8832/HTML-CSE-22.git
+git push -u origin main
+git push-u origin master
+git commit 
